@@ -70,12 +70,6 @@ const register = async () => {
           Volver a personajes
         </router-link>
       </div>
-
-      <img
-        src="https://undraw.co/api/illustrations/secure_login.svg"
-        alt="Register illustration"
-        class="mt-6"
-      />
     </div>
   </div>
 </template>

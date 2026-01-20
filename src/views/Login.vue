@@ -22,7 +22,8 @@ const login = async () => {
 
     router.push('/favoritos')
   } catch (error) {
-    Swal.fire('Email o contraseña incorrectos' + error)
+    Swal.fire('Email o contraseña incorrectos')
+    console.log(error)
   }
 }
 </script>
